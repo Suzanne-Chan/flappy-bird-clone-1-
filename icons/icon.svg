@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#2a1b5e"/>
+  <!-- ringed planet, bottom right -->
+  <g transform="rotate(-20 420 428)">
+    <path d="M268 428A152 34 0 0 1 572 428" fill="none" stroke="#1d1240" stroke-width="24"/>
+    <path d="M268 428A152 34 0 0 1 572 428" fill="none" stroke="#ffd23f" stroke-width="12"/>
+    <circle cx="420" cy="428" r="96" fill="#ff7a59" stroke="#1d1240" stroke-width="10"/>
+    <circle cx="392" cy="392" r="16" fill="#fff8ec" opacity=".4"/>
+    <path d="M268 428A152 34 0 0 0 572 428" fill="none" stroke="#1d1240" stroke-width="24"/>
+    <path d="M268 428A152 34 0 0 0 572 428" fill="none" stroke="#ffd23f" stroke-width="12"/>
+  </g>
+  <!-- small teal moon, top left -->
+  <circle cx="92" cy="96" r="34" fill="#3fd0c9" stroke="#1d1240" stroke-width="8"/>
+  <circle cx="82" cy="86" r="8" fill="#fff8ec" opacity=".4"/>
+  <!-- stars -->
+  <g fill="#fff8ec">
+    <path d="M392 92q0 22 22 22q-22 0-22 22q0-22-22-22q22 0 22-22z"/>
+    <path d="M180 64q0 13 13 13q-13 0-13 13q0-13-13-13q13 0 13-13z"/>
+    <path d="M70 330q0 14 14 14q-14 0-14 14q0-14-14-14q14 0 14-14z"/>
+    <circle cx="300" cy="60" r="5"/><circle cx="460" cy="200" r="5"/><circle cx="140" cy="200" r="4"/>
+    <circle cx="250" cy="450" r="4"/><circle cx="40" cy="450" r="5"/><circle cx="470" cy="40" r="4"/>
+  </g>
+  <!-- exhaust puffs -->
+  <g fill="#8f7bd6">
+    <circle cx="96" cy="400" r="18" />
+    <circle cx="66" cy="438" r="13" opacity=".7"/>
+  </g>
+  <!-- rocket -->
+  <g transform="translate(256 256) rotate(-40) scale(3.6) translate(13 0)" stroke="#1d1240" stroke-width="3" stroke-linejoin="round">
+    <path d="M-24-8Q-50-6-66 0Q-50 6-24 8Z" fill="#ff9a2e"/>
+    <path d="M-24-4Q-41-3-50 0Q-41 3-24 4Z" fill="#ffd23f" stroke="none"/>
+    <path d="M-2-12L-20-25L-27-23L-22-9Z" fill="#ff7a59"/>
+    <path d="M-2 12L-20 25L-27 23L-22 9Z" fill="#ff7a59"/>
+    <path d="M12-13L-16-13Q-28-13-28 0Q-28 13-16 13L12 13Z" fill="#fff8ec"/>
+    <path d="M12-13Q34-10 40 0Q34 10 12 13Z" fill="#ff7a59"/>
+    <circle cx="-1" cy="0" r="7.5" fill="#3fd0c9"/>
+    <circle cx="-3.2" cy="-2.6" r="2.3" fill="#fff8ec" stroke="none"/>
+  </g>
+</svg>
